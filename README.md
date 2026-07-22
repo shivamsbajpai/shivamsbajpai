@@ -9,38 +9,24 @@
 
 <table>
 <tr>
-<td width="33%" valign="top">
-
-### 🎙️ [agentaud.io](https://agentaud.io)
-
-**The voice layer for your Mac.**
-
-Speak, and it *types* — or let it *act*. Push-to-talk dictation in any app, plus a command mode that turns natural language into real system actions.
-
-Speech is processed **on-device** — only text ever leaves your machine.
-
-`macOS 13+ · Apple silicon`
-
+<td width="50%" valign="top">
+  <p align="center">
+    <img src="assets/agentaudio.png" width="72" height="72" alt="agentaud.io" />
+  </p>
+  <h3 align="center"><a href="https://agentaud.io">agentaud.io</a></h3>
+  <p align="center"><b>The voice layer for your Mac.</b></p>
+  <p>Speak, and it <i>types</i> — or let it <i>act</i>. Push-to-talk dictation in any app, plus a command mode that turns natural language into real system actions.</p>
+  <p>Speech stays <b>on-device</b>.</p>
+  <p align="center"><code>macOS 13+ · Apple silicon</code></p>
 </td>
-<td width="33%" valign="top">
-
-### 🛍️ [dopakart.com](https://dopakart.com)
-
-**Shop the feeling, pay yourself.**
-
-An online store that flips the script: the money you'd spend gets invested into *your own* portfolio instead.
-
-Real brands, normal checkout — **non-custodial**, so the store never holds your funds.
-
-</td>
-<td width="33%" valign="top">
-
-### 🌐 [shivambajpai.com](https://shivambajpai.com)
-
-**My corner of the web.**
-
-Who I am and the things I've made — a small, hand-built portfolio.
-
+<td width="50%" valign="top">
+  <p align="center">
+    <img src="assets/dopakart.png" width="72" height="72" alt="dopakart.com" />
+  </p>
+  <h3 align="center"><a href="https://dopakart.com">dopakart.com</a></h3>
+  <p align="center"><b>Shop the feeling, pay yourself.</b></p>
+  <p>An online store that flips the script: the money you'd spend gets invested into <i>your own</i> portfolio instead.</p>
+  <p>Real brands, normal checkout — <b>non-custodial</b>, so the store never holds your funds.</p>
 </td>
 </tr>
 </table>
@@ -48,7 +34,5 @@ Who I am and the things I've made — a small, hand-built portfolio.
 <br>
 
 <p align="center">
-  <a href="https://agentaud.io">agentaud.io</a> ·
-  <a href="https://dopakart.com">dopakart.com</a> ·
-  <a href="https://shivambajpai.com">shivambajpai.com</a>
+  🌐 &nbsp;<a href="https://shivambajpai.com"><b>shivambajpai.com</b></a> &nbsp;—&nbsp; my portfolio &amp; corner of the web
 </p>
