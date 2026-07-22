@@ -33,5 +33,5 @@
 <br>
 
 <p align="center">
-  🌐 &nbsp;<a href="https://shivambajpai.com"><b>shivambajpai.com</b></a> &nbsp;—&nbsp; my portfolio &amp; corner of the web
+  <img src="assets/shivambajpai.png" width="20" height="20" align="absmiddle" alt="" /> &nbsp;<a href="https://shivambajpai.com"><b>shivambajpai.com</b></a> &nbsp;—&nbsp; my portfolio &amp; corner of the web
 </p>
