@@ -1,7 +1,6 @@
 <h1 align="center">Shivam Bajpai</h1>
 
 <p align="center">
-  I build small products — mostly solo, with AI in the loop.<br>
   Here's what I'm shipping right now.
 </p>
 
