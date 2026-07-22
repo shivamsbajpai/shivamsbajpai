@@ -1,4 +1,4 @@
-<h1 align="center">Shivam Bajpai</h1>
+<h1 align="center">Shivam</h1>
 
 <p align="center">
   Here's what I'm shipping right now.
