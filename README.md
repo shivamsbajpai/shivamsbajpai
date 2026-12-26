@@ -1,7 +1,9 @@
 <h1 align="center">Shivam</h1>
 
 <p align="center">
-  Here's what I'm shipping right now.
+  I build security for AI agents at Zscaler as a Senior Staff Software Development Engineer.
+  <br />
+  Here's what I'm shipping on the side.
 </p>
 
 <br>
